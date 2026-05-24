@@ -190,10 +190,25 @@ C:\Users\Настя\.cursor\projects\...\vk-games-bot
 
 ---
 
+## ☁️ Railway 24/7 (рекомендуется)
+
+1. Код в GitHub: [gutmannastya-cpu/vk-games-bot](https://github.com/gutmannastya-cpu/vk-games-bot)
+2. [Railway.app](https://railway.app) → Deploy from GitHub
+3. Variables: `VK_GROUP_TOKEN`, `VK_GROUP_ID=239040967`
+
+Подробно: **[RAILWAY.md](RAILWAY.md)**
+
+## 📁 Локальная папка
+
+```
+C:\Users\Настя\Documents\vk-games-bot
+```
+
+Запуск: двойной щелчок **`start_bot.bat`**
+
 ## 📞 Сообщество
 
-После запуска бот работает в вашем сообществе VK.  
-Ссылка на группу: `https://vk.com/club{VK_GROUP_ID}`
+`https://vk.com/club239040967`
 
 ---
 

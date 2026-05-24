@@ -1,28 +1,19 @@
-# Как залить бот на GitHub
+# GitHub — gutmannastya-cpu/vk-games-bot
 
-Код лежит у вас в папке **`Documents\vk-games-bot`** (постоянное место, не временная папка Cursor).
+Репозиторий: https://github.com/gutmannastya-cpu/vk-games-bot
 
-## Шаг 1 — создать репозиторий на GitHub
+Код в папке: **`C:\Users\Настя\Documents\vk-games-bot`**
 
-1. Откройте https://github.com/new  
-2. Имя репозитория: `vk-games-bot`  
-3. **Private** (рекомендуется — там будут инструкции с токеном)  
-4. Без README / .gitignore (они уже в проекте)  
-5. Нажмите **Create repository**
-
-## Шаг 2 — отправить код (PowerShell)
-
-Замените `ВАШ_ЛОГИН` на свой логин GitHub:
+## Отправить / обновить код (PowerShell)
 
 ```powershell
-cd "$env:USERPROFILE\Documents\vk-games-bot"
+cd $env:USERPROFILE\Documents\vk-games-bot
 
-git init
+git remote remove origin 2>$null
+git remote add origin https://github.com/gutmannastya-cpu/vk-games-bot.git
 git add .
-git commit -m "GameBase VK bot: каталог игр и коллекция"
-
+git commit -m "Update bot" 2>$null
 git branch -M main
-git remote add origin https://github.com/ВАШ_ЛОГИН/vk-games-bot.git
 git push -u origin main
 ```
 
