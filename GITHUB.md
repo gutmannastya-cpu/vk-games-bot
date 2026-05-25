@@ -1,5 +1,5 @@
 # GitHub — gutmannastya-cpu/vk-games-bot
-
+ДЛЯ ЗАПОМИНАНИЯ ФАЙЛ
 Репозиторий: https://github.com/gutmannastya-cpu/vk-games-bot
 
 Код в папке: **`C:\Users\Настя\Documents\vk-games-bot`**
